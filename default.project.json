@@ -5,6 +5,15 @@
     "ReplicatedStorage": {
       "Shared": {
         "$path": "src/shared"
+      },
+      "Remotes": {
+        "$className": "Folder",
+        "CombatAction": {
+          "$className": "RemoteEvent"
+        },
+        "CombatFx": {
+          "$className": "RemoteEvent"
+        }
       }
     },
     "ServerScriptService": {
@@ -25,9 +34,53 @@
         "$properties": {
           "Anchored": true,
           "Locked": true,
-          "Position": [0, -10, 0],
-          "Size": [512, 20, 512]
+          "Position": [
+            0,
+            -10,
+            0
+          ],
+          "Size": [
+            512,
+            20,
+            512
+          ]
         }
+      },
+      "ArenaSpawn": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "CanCollide": false,
+          "Transparency": 1,
+          "Neutral": true,
+          "Duration": 0,
+          "Position": [
+            0,
+            1.5,
+            32
+          ],
+          "Size": [
+            12,
+            1,
+            6
+          ]
+        }
+      }
+    },
+    "Lighting": {
+      "$properties": {
+        "ClockTime": 0,
+        "Brightness": 1,
+        "Ambient": [
+          0.33,
+          0.33,
+          0.43
+        ],
+        "OutdoorAmbient": [
+          0.27,
+          0.27,
+          0.37
+        ]
       }
     }
   }

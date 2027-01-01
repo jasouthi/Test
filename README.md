@@ -2,9 +2,12 @@
 
 A Roblox role-playing game set in a Dungeons & Dragons-style fantasy world.
 
-There is no gameplay yet. This is the starting project: the code lives here as
-files, and a free tool called [Rojo](https://rojo.space/docs/v7/) copies it
-into Roblox Studio while you work.
+So far there is one combat room, built to find out whether fighting feels good:
+you play the Bulwark (sword and shield) against small groups of Gloamlings. See
+[Play the combat room](#play-the-combat-room).
+
+The code lives here as files, and a free tool called
+[Rojo](https://rojo.space/docs/v7/) copies it into Roblox Studio while you work.
 
 ## What is in here
 
@@ -14,6 +17,7 @@ into Roblox Studio while you work.
 | `src/client` | Code that runs on each player's device | StarterPlayer > StarterPlayerScripts > Client |
 | `src/shared` | Code that both sides can use | ReplicatedStorage > Shared |
 | `default.project.json` | Tells Rojo which folder goes where | |
+| `tests` | Checks for the dice and hit rules, run outside Studio | |
 | `rokit.toml` | Records which version of Rojo this project uses | |
 
 File endings matter: `.server.luau` becomes a Script, `.client.luau` becomes a
@@ -147,6 +151,32 @@ This gives you the plugin that matches your Rojo version.
 4. To see live syncing, open `src/shared/SyncCheck.luau` in a text editor,
    change `is synced` to `is synced live`, and save. Press **Play** again and
    the new words should appear. Change it back when you are done.
+
+## Play the combat room
+
+Finish the setup above, then press **Play** in Studio and walk forward.
+
+| | Computer | Phone |
+| --- | --- | --- |
+| Attack (hold to keep swinging) | Left mouse button | Attack button |
+| Shield Slam | Q | Shield Slam button |
+
+- Each attack rolls a 20-sided die on the server and adds your Might (3).
+  Reaching the Gloamling's Guard (12) deals full damage, lower deals half, and a
+  natural 20 deals double.
+- Shield Slam spins a big die, then makes one roll against everyone in front of
+  you. It knocks them back and makes them chase you.
+- A Gloamling swells and turns red before it strikes. Step away to dodge.
+- Clear the room and another group arrives five seconds later.
+
+To see it as a phone would, turn on Studio's device emulator. To try it with
+friends, use Studio's option to test with a local server and two players.
+
+### Change how it feels
+
+Speeds, damage, ranges, dice sizes and sounds are all in
+`src/shared/CombatConfig.luau`. Change a number, save, and press **Play** again.
+Good ones to try first are `Cooldown`, `HitDelay` and `KnockbackSpeed`.
 
 ## Everyday use
 
