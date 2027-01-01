@@ -62,8 +62,13 @@ Invoke-RestMethod https://raw.githubusercontent.com/rojo-rbx/rokit/main/scripts/
 curl -sSf https://raw.githubusercontent.com/rojo-rbx/rokit/main/scripts/install.sh | bash
 ```
 
-Close the terminal when it finishes, then repeat step 2 to open a new one. The
-new terminal is what makes the `rokit` command available.
+The installer changes your PATH, the list of places your computer looks for
+commands, so `rokit` will not work until you do this:
+
+- **Windows:** restart your PC.
+- **Mac:** close the terminal.
+
+Then repeat step 2 to open a new terminal in the project folder.
 
 ### 4. Install Rojo
 
@@ -148,7 +153,7 @@ terrain. Place files are not stored in this repository.
 
 | Problem | Try this |
 | --- | --- |
-| `rokit` or `rojo` is not recognized | Close every terminal window and open a new one. On Windows, restart the computer if that is not enough. |
+| `rokit` or `rojo` is not recognized | On Windows, restart your PC. On a Mac, close every terminal window and open a new one. |
 | `rojo` cannot find a project file | Your terminal is in the wrong folder. Repeat step 2 of the setup. |
 | Rojo is missing from the Plugins tab | Restart Studio. If it is still missing, run `rojo plugin install` again. |
 | The plugin cannot connect | Check that `rojo serve` is still running and that the plugin shows `localhost` and `34872`. |
