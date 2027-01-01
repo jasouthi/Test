@@ -70,6 +70,16 @@ commands, so `rokit` will not work until you do this:
 
 Then repeat step 2 to open a new terminal in the project folder.
 
+**Windows, without restarting right now:** paste this into the PowerShell window
+you already have open, then carry on with step 4 in that same window.
+
+```powershell
+$env:Path += ";$env:USERPROFILE\.rokit\bin"
+```
+
+This only fixes that one window. Restart your PC later so that `rokit` and
+`rojo` work in every new window.
+
 ### 4. Install Rojo
 
 ```sh
@@ -153,7 +163,7 @@ terrain. Place files are not stored in this repository.
 
 | Problem | Try this |
 | --- | --- |
-| `rokit` or `rojo` is not recognized | On Windows, restart your PC. On a Mac, close every terminal window and open a new one. |
+| `rokit` or `rojo` is not recognized | On Windows, restart your PC, or use the PowerShell line at the end of setup step 3 to fix just the window you have open. On a Mac, close every terminal window and open a new one. |
 | `rojo` cannot find a project file | Your terminal is in the wrong folder. Repeat step 2 of the setup. |
 | Rojo is missing from the Plugins tab | Restart Studio. If it is still missing, run `rojo plugin install` again. |
 | The plugin cannot connect | Check that `rojo serve` is still running and that the plugin shows `localhost` and `34872`. |
