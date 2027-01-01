@@ -1,0 +1,9 @@
+# Place files are built by Rojo (rojo build)
+/*.rbxl
+/*.rbxlx
+
+# Roblox Studio lock files
+/*.rbxl.lock
+/*.rbxlx.lock
+
+sourcemap.json
