@@ -97,7 +97,8 @@ You should see `Rojo 7.8.1`.
 
 ### 5. Install the Rojo plugin in Studio
 
-Close Roblox Studio, then run:
+Close Roblox Studio. Then, in the same terminal window you used for step 4
+(PowerShell on Windows, Terminal on a Mac), run:
 
 ```sh
 rojo plugin install
